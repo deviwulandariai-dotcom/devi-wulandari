@@ -2,12 +2,10 @@ import type { Metadata } from 'next';
 import { createClient } from '@/lib/supabase/server';
 import HeroSection from '@/components/public/HeroSection';
 import ProjectGrid from '@/components/public/ProjectGrid';
-import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { ArrowRight, Mail } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from '@/components/icons/BrandIcons';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 
 export const metadata: Metadata = {
   title: 'Home',

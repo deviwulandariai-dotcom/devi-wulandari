@@ -46,7 +46,7 @@ export async function createProject(formData: FormData) {
     featured: formData.get('featured') === 'true',
   };
 
-  const { data, error } = await supabase.from('projects').insert(payload).select().single();
+  const { error } = await supabase.from('projects').insert(payload).select().single();
   if (error) return { error: error.message };
 
   revalidatePath('/dashboard/projects');

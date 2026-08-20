@@ -7,7 +7,6 @@ import { ArrowRight, Download, Sparkles } from 'lucide-react';
 import { GithubIcon } from '@/components/icons/BrandIcons';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { getInitials } from '@/lib/utils';
 import { Profile } from '@/lib/types';
 

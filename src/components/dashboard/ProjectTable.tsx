@@ -4,7 +4,7 @@ import { useState, useTransition } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
-  MoreHorizontal, Pencil, Trash2, Eye, EyeOff, Star, StarOff,
+  MoreHorizontal, Pencil, Trash2, Eye, Star, StarOff,
 } from 'lucide-react';
 import {
   Table, TableBody, TableCell, TableHead, TableHeader, TableRow,

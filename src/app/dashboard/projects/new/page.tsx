@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import ProjectForm from '@/components/dashboard/ProjectForm';
 
 export const metadata: Metadata = { title: 'Tambah Project' };
